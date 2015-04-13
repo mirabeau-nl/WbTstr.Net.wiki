@@ -26,9 +26,9 @@ If you installed the VS extension you can add a new test with "add new item" (Ct
 		{
     	    public MyFirstTest()
     	    {
-    	        SeleniumWebDriver.Bootstrap(
-    	            SeleniumWebDriver.Browser.Chrome
-    	        );
+    	      WbTstr.Configure()
+			  .PreferedBrowser().IsChrome();
+			  WbTstr.Bootstrap();
     	    }
  
     	    [TestCase]
